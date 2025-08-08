@@ -3,9 +3,9 @@ import FlashCard from "./FlashCard";
 import MatchingGame from "./MatchingGame";
 
 const sampleWords = [
-  { word: "apple", meaning: "사과" },
-  { word: "dog", meaning: "개" },
-  { word: "book", meaning: "책" },
+  { word: "문지권의 차", meaning: "벤츠" },
+  { word: "문지권의 집", meaning: "영통" },
+  { word: "문지권의 옷", meaning: "폴로" },
 ];
 
 function App() {

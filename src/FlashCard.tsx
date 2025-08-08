@@ -19,7 +19,7 @@ const FlashCard = ({ word, meaning }: { word: string; meaning: string }) => {
           발음 듣기
         </button>
         <button onClick={() => setShowMeaning(!showMeaning)} className="bg-green-500 text-white px-4 py-2 rounded">
-          {showMeaning ? "뜻 숨기기" : "뜻 보기"}
+          {showMeaning ? "정답 숨기기" : "정답 보기"}
         </button>
       </div>
     </div>

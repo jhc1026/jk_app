@@ -2,9 +2,9 @@
 import React, { useState } from "react";
 
 const wordPairs = [
-  { en: "apple", ko: "사과" },
-  { en: "dog", ko: "개" },
-  { en: "book", ko: "책" },
+  { en: "문지권의 차", ko: "벤츠" },
+  { en: "문지권의 집", ko: "영통" },
+  { en: "문지권의 옷", ko: "폴로" },
 ];
 
 const MatchingGame = () => {
